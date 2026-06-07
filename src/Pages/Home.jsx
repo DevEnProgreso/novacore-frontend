@@ -57,8 +57,22 @@ function Home() {
 
   if (error) {
     return (
-      <div className="min-h-screen bg-black flex items-center justify-center">
-        <p className="text-red-400 text-xl">{error}</p>
+      <div className="min-h-screen bg-black flex flex-col items-center justify-center text-center px-4">
+        <h2 className="text-3xl md:text-4xl font-bold text-cyan-400 mb-4 tracking-widest drop-shadow-[0_0_15px_rgba(34,211,238,0.8)]">
+          🚧 DEMO MODE 🚧
+        </h2>
+        <p className="text-gray-300 text-lg mb-2 max-w-xl">
+          The backend isn't running on this deployment.
+        </p>
+        <p className="text-gray-400 text-base max-w-xl mb-6">
+          To view the page{" "}
+          <span className="text-cyan-400 font-bold">100% working</span> (live
+          products, cart, checkout & orders), contact{" "}
+          <span className="text-cyan-400 font-bold">Frederick</span> 😎
+        </p>
+        <p className="text-gray-600 text-sm">
+          Frontend: React + Vite + Tailwind · Backend: ASP.NET Core + SQL Server
+        </p>
       </div>
     );
   }
